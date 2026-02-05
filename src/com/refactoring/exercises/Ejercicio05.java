@@ -6,6 +6,8 @@ package com.refactoring.exercises;
 public class Ejercicio05 {
 
     public double calcularPrecioFinal(double precioBase, double tasaImpuesto, double descuento) {
-        return precioBase * (1 + tasaImpuesto) * (1 - descuento);
+        double FaactorImpuesto = 1 + tasaImpuesto;
+		return precioBase * FaactorImpuesto * (1 - descuento);
     }
 }
+//Seleccionamos "1 + tasaImpuesto"-> Refactor->Extract local variable

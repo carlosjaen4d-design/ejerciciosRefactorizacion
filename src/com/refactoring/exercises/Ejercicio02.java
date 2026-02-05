@@ -7,9 +7,15 @@ public class Ejercicio02 {
 
     public double procesarCompra(double precio, int cantidad, boolean esClienteVIP) {
         double total = precio * cantidad;
-        if (esClienteVIP) {
-            total = total - (total * 0.15);
-        }
+        total = aplicarDescuentoVip(esClienteVIP, total);
         return total;
     }
+
+	private double aplicarDescuentoVip(boolean esClienteVIP, double total) {
+		if (esClienteVIP) {
+            total = total - (total * 0.15);
+        }
+		return total;
+	}
 }
+// Extraer método

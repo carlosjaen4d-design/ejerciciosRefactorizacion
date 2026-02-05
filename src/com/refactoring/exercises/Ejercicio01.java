@@ -5,7 +5,7 @@ package com.refactoring.exercises;
 
 public class Ejercicio01 {
 
-	public double calc(double x, int cantida) {
-		return x * cantida;
+	public double calcularTotal(double precio, int cantidad) {
+		return precio * cantidad;
 	}
 }
